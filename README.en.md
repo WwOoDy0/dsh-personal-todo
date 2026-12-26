@@ -7,6 +7,16 @@
 ![license](https://img.shields.io/badge/license-Apache--2.0-blue)
 ![dsh](https://img.shields.io/badge/dsh-%3E%3D0.2.2-blue)
 
+## Screenshots
+
+| ToDoList entry on the right-sidebar guide | Empty list and settings |
+| --- | --- |
+| ![ToDoList entry on the right-sidebar guide](docs/images/guide-entry.png) | ![Empty list and settings](docs/images/todo-empty.png) |
+
+| Add todo dialog | Todo list |
+| --- | --- |
+| ![Add todo dialog](docs/images/todo-add-dialog.png) | ![Todo list and settings](docs/images/todo-list.png) |
+
 ## Install
 
 This repository is a source-level fork with package name `dsh-personal-todo`; **it is not published to npm**. Download `dsh-personal-todo-<version>.tgz` from [Releases](https://github.com/WwOoDy0/dsh-personal-todo/releases) and run `dsh plugin --profile desktop add <downloaded .tgz path>`. Build from the project root with `pnpm install && pnpm run build && pnpm run build:client` (or `pnpm pack` to produce an installable archive); from source, run `dsh plugin --profile desktop add link:<clone dir>`.

@@ -7,6 +7,16 @@
 ![license](https://img.shields.io/badge/license-Apache--2.0-blue)
 ![dsh](https://img.shields.io/badge/dsh-%3E%3D0.2.2-blue)
 
+## 截图
+
+| 右侧栏引导页的 ToDoList 入口 | 待办为空 / 设置区 |
+| --- | --- |
+| ![右侧栏引导页的 ToDoList 入口](docs/images/guide-entry.png) | ![待办为空与设置区](docs/images/todo-empty.png) |
+
+| 添加代办 | 待办列表 |
+| --- | --- |
+| ![添加代办弹窗](docs/images/todo-add-dialog.png) | ![待办列表与设置区](docs/images/todo-list.png) |
+
 ## 安装
 
 本仓库是源码级定制版，包名 `dsh-personal-todo`，**不发布 npm**。在 [Releases](https://github.com/WwOoDy0/dsh-personal-todo/releases) 下载 `dsh-personal-todo-<版本>.tgz`，然后运行 `dsh plugin --profile desktop add <下载的 .tgz 路径>`。从源码构建：`pnpm install && pnpm run build && pnpm run build:client`（或 `pnpm pack` 生成安装包）；从源码目录用 `dsh plugin --profile desktop add link:<克隆目录>`。
