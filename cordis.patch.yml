@@ -1,0 +1,8 @@
+# dsh-personal-todo bundle 层：插入插件行。
+# host 半（exports "."）跑在 host 进程（TodoService + webServer API + 定时调度 + agent 工具 + 公告）；
+# client 半（exports "./client"，/plugins/<id>/client.js）跑在 Web GUI（右侧栏待办 tab（含引导页 ToDoList 入口，默认不展开）+ 完成确认 + 系统通知测试）。
+# 本插件是**全局个人待办**，不监听任何会话事件。
+- insert:
+    - id: personal-todo
+      name: 'dsh-personal-todo'
+      config: {}

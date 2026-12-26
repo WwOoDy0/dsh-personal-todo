@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Personal todo",
+    "description": "A global personal to-do list for DeepSeek Harness. The Todos tab does not open automatically: click \"Open sidebar\" in the conversation header and choose \"ToDoList\" on the right-sidebar guide. Add tags and notes, attach files or paste images, and get silent system notifications when an item is due; unfinished items are reminded hourly. Attachments are copied into the current data directory and deleted when the todo is completed. Data stays on this machine, and reminders require DeepSeek Harness to be running."
+  }
+}
